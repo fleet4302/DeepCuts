@@ -1,0 +1,153 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/song_select_scene.gd" id="1_script"]
+
+[node name="SongSelect" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Bg" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0509804, 0.0588235, 0.0705882, 1)
+
+[node name="SafeMargin" type="MarginContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 28
+theme_override_constants/margin_top = 36
+theme_override_constants/margin_right = 28
+theme_override_constants/margin_bottom = 36
+
+[node name="RootCol" type="VBoxContainer" parent="SafeMargin"]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="HeaderRow" type="HBoxContainer" parent="SafeMargin/RootCol"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="TitleCol" type="VBoxContainer" parent="SafeMargin/RootCol/HeaderRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HeaderTitle" type="Label" parent="SafeMargin/RootCol/HeaderRow/TitleCol"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.486275, 1, 0.419608, 1)
+theme_override_font_sizes/font_size = 42
+text = "DEEP CUTS"
+
+[node name="HeaderSub" type="Label" parent="SafeMargin/RootCol/HeaderRow/TitleCol"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.545098, 0.580392, 0.619608, 1)
+theme_override_font_sizes/font_size = 24
+text = "RHYTHM CORE PROTOTYPE"
+
+[node name="CalibrateBtn" type="Button" parent="SafeMargin/RootCol/HeaderRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(220, 86)
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "Calibrate"
+
+[node name="StatusRow" type="HBoxContainer" parent="SafeMargin/RootCol"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="OffsetLbl" type="Label" parent="SafeMargin/RootCol/StatusRow"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(0.901961, 0.929412, 0.952941, 1)
+theme_override_font_sizes/font_size = 26
+text = "Audio Offset: +0.0 ms"
+
+[node name="RefreshBtn" type="Button" parent="SafeMargin/RootCol/StatusRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(180, 68)
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Refresh"
+
+[node name="SongList" type="ItemList" parent="SafeMargin/RootCol"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 28
+fixed_icon_size = Vector2i(0, 0)
+
+[node name="SongInfoLbl" type="Label" parent="SafeMargin/RootCol"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.85, 0.88, 0.92, 1)
+theme_override_font_sizes/font_size = 24
+text = "Select a track..."
+autowrap_mode = 3
+
+[node name="DiffLbl" type="Label" parent="SafeMargin/RootCol"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.545098, 0.580392, 0.619608, 1)
+theme_override_font_sizes/font_size = 24
+text = "DIFFICULTY"
+
+[node name="DiffRow" type="HBoxContainer" parent="SafeMargin/RootCol"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="EasyBtn" type="Button" parent="SafeMargin/RootCol/DiffRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 96)
+layout_mode = 2
+size_flags_horizontal = 3
+toggle_mode = true
+theme_override_font_sizes/font_size = 28
+text = "EASY"
+
+[node name="NormalBtn" type="Button" parent="SafeMargin/RootCol/DiffRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 96)
+layout_mode = 2
+size_flags_horizontal = 3
+toggle_mode = true
+button_pressed = true
+theme_override_font_sizes/font_size = 28
+text = "NORMAL"
+
+[node name="HardBtn" type="Button" parent="SafeMargin/RootCol/DiffRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 96)
+layout_mode = 2
+size_flags_horizontal = 3
+toggle_mode = true
+theme_override_font_sizes/font_size = 28
+text = "HARD"
+
+[node name="PlayBtn" type="Button" parent="SafeMargin/RootCol"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+theme_override_colors/font_color = Color(0.486275, 1, 0.419608, 1)
+theme_override_font_sizes/font_size = 38
+text = "PLAY"
+
+[node name="PathLbl" type="Label" parent="SafeMargin/RootCol"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.545098, 0.580392, 0.619608, 1)
+theme_override_font_sizes/font_size = 20
+text = "Songs folder: user://songs"
+autowrap_mode = 3

@@ -1,0 +1,7 @@
+# numpy<2.4 keeps x86-64 SSE2 compatibility (numpy 2.4+ requires SSE4.2 / x86-64-v2)
+numpy>=2.0,<2.4
+scipy>=1.14,<1.17
+librosa>=0.10.2
+soundfile>=0.12
+sounddevice>=0.5
+PySide6-Essentials>=6.8

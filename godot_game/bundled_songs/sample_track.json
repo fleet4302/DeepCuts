@@ -1,0 +1,7366 @@
+{
+  "format_version": 1,
+  "title": "sample_track",
+  "audio_file": "sample_track.ogg",
+  "tempo": 161.5,
+  "tempo_confidence": 0.6085,
+  "duration_ms": 141549,
+  "offset_ms": 0,
+  "sections": [
+    {
+      "label": "intro",
+      "start_ms": 0,
+      "end_ms": 18065,
+      "intensity": 0.2945
+    },
+    {
+      "label": "drop",
+      "start_ms": 18065,
+      "end_ms": 53092,
+      "intensity": 0.8917
+    },
+    {
+      "label": "drop",
+      "start_ms": 53092,
+      "end_ms": 82884,
+      "intensity": 0.9913
+    },
+    {
+      "label": "verse",
+      "start_ms": 82884,
+      "end_ms": 100508,
+      "intensity": 0.293
+    },
+    {
+      "label": "drop",
+      "start_ms": 100508,
+      "end_ms": 129289,
+      "intensity": 0.9745
+    },
+    {
+      "label": "outro",
+      "start_ms": 129289,
+      "end_ms": 141549,
+      "intensity": 0.0615
+    }
+  ],
+  "difficulties": {
+    "easy": [
+      {
+        "time_ms": 3437,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 3808,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 4563,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 6444,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 7140,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 8928,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 9265,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 9985,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 10879,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 12585,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 12934,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 13630,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 14086,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 14780,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 15511,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 15882,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 16567,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 16997,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 17752,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 18471,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 18889,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 19691,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 19990,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 20736,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 21177,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 21850,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 22365,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 22883,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 23568,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 23940,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 24741,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 25066,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 25797,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 26157,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 26912,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 27643,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 28050,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 28828,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 29466,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 29884,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 30569,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 30952,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 31742,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 32090,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 33216,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 33634,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 34319,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 34737,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 35486,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 35747,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 36569,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 36862,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 37570,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 37965,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 38708,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 39079,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 39776,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 40612,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 40890,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 41777,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 42388,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 42794,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 43526,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 43941,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 44684,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 45424,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 45685,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 46428,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 46811,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 47891,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 48251,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 48994,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 49400,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 50155,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 50515,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 51342,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 51792,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 52393,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 52895,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 53777,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 54242,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 54990,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 55301,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 56084,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 56692,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 57197,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 57829,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 58306,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 58932,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 59687,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 60116,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 60767,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 61138,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 62491,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 63007,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 63548,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 64154,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 64931,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 65202,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 66020,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 66351,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 67082,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 67384,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 68429,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 68870,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 70089,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 70751,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 71134,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 71854,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 72469,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 73058,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 73712,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 74455,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 74850,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 75839,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 76696,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 77357,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 77798,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 78553,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 78855,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 79633,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 80248,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 80728,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 81261,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 81831,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 82489,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 85891,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 86262,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 87028,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 88898,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 89594,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 91382,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 91719,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 92439,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 93350,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 93901,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 95039,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 95411,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 96084,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 96514,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 97257,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 97965,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 98337,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 99021,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 99439,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 100063,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 100926,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 101343,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 102156,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 102426,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 103190,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 103631,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 104304,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 104819,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 105349,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 106034,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 106556,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 107195,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 107973,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 108491,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 109180,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 109517,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 110208,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 110649,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 111270,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 111781,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 112640,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 113046,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 113755,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 114196,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 114881,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 115380,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 116088,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 116611,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 117121,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 117876,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 118619,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 118991,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 119757,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 120094,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 121545,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 121986,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 123066,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 123402,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 124505,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 124912,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 125991,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 126375,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 127431,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 127861,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 128906,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 129289,
+        "lane": 1,
+        "type": "tap"
+      }
+    ],
+    "normal": [
+      {
+        "time_ms": 3437,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 3808,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 4000,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 4323,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 4563,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 4969,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 5576,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 6444,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 6444,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 6641,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 6815,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 7608,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 7930,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 8411,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 8928,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 8928,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 9265,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 9613,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 9985,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 10403,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 10879,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 10879,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 11107,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 11552,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 11889,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 12159,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 12585,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 12585,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 12934,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 13305,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 13630,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 13630,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 14086,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 14338,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 14780,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 15105,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 15511,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 15758,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 16091,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 16242,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 16567,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 16951,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 17105,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 17299,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 17609,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 18155,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 18379,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 18564,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 18889,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 19242,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 19458,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 19691,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 19958,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 20329,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 20712,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 21014,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 21212,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 21409,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 21792,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 22053,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 22365,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 22567,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 22814,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 23150,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 23388,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 23568,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 23816,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 24195,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 24413,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 24593,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 24874,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 25246,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 25426,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 25797,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 26037,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 26253,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 26517,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 26819,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 27063,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 27283,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 27539,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 27876,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 28105,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 28352,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 28572,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 29009,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 29153,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 29354,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 29594,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 30209,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 30360,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 30569,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 30712,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 31335,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 31487,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 31646,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 31858,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 32438,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 32856,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 33024,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 33216,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 33634,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 33924,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 34134,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 34319,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 34679,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 34940,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 35151,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 35376,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 35712,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 36153,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 36153,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 36386,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 36718,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 37210,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 37570,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 37814,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 37965,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 38290,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 38708,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 38969,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 39236,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 39393,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 39741,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 39979,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 40339,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 40565,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 40890,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 41053,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 41355,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 41645,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 41908,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 42226,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 42388,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 42666,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 42910,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 43230,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 43468,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 43731,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 43941,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 44269,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 44524,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 44931,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 45116,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 45424,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 45662,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 45933,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 46208,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 46428,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 46683,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 46962,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 47284,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 47891,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 48123,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 48367,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 48553,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 48994,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 49208,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 49400,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 49807,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 50155,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 50515,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 50695,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 50875,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 51223,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 51630,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 51792,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 52001,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 52291,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 52698,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 52895,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 53092,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 53441,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 53777,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 54012,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 54192,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 54489,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 54857,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 55062,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 55252,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 55589,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 55960,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 56422,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 56692,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 56924,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 57075,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 57493,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 57829,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 58178,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 58561,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 58932,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 59153,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 59350,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 59687,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 60093,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 60273,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 60453,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 60767,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 61138,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 61370,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 61521,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 61858,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 62204,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 62431,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 62671,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 62911,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 63205,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 63463,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 63762,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 63913,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 64401,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 64586,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 64865,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 65100,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 65442,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 65608,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 65980,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 66154,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 66502,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 66688,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 66990,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 67222,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 67512,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 67767,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 68127,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 68429,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 68615,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 68847,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 69254,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 69457,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 69660,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 69915,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 70403,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 70577,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 70774,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 71134,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 71436,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 71692,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 71854,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 72237,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 72469,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 72890,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 73137,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 73329,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 73608,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 73959,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 74176,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 74455,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 74672,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 74983,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 75186,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 75546,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 75749,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 76199,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 76382,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 76661,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 77032,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 77357,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 77752,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 77926,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 78124,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 78405,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 78855,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 79058,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 79238,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 79598,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 79958,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 80140,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 80335,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 80695,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 80991,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 81261,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 81583,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 81798,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 81995,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 82292,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 82621,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 85891,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 86262,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 86448,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 86831,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 87028,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 87400,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 88898,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 88898,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 89095,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 89594,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 90062,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 90384,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 90860,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 91382,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 91382,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 91719,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 92067,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 92439,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 92845,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 93321,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 93576,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 93777,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 94238,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 95039,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 95039,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 95411,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 95411,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 96061,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 96204,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 96444,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 96792,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 97268,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 97268,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 97570,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 97965,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 98337,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 98545,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 98696,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 99021,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 99405,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 99551,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 99753,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 100063,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 100833,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 101018,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 101343,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 101489,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 101846,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 102067,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 102426,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 102585,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 103166,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 103468,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 103723,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 103874,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 104246,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 104594,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 104819,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 105036,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 105268,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 105674,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 106034,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 106220,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 106405,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 106693,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 107050,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 107334,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 107508,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 107706,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 108228,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 108371,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 108611,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 108774,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 109296,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 109517,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 109679,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 109866,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 110411,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 110620,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 110806,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 110961,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 111463,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 111781,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 112001,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 112338,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 112640,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 112814,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 113046,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 113406,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 113755,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 113964,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 114196,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 114457,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 114814,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 115287,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 115659,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 115659,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 115929,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 116320,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 116762,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 117001,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 117272,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 117481,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 117876,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 118062,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 118416,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 118619,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 118898,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 119153,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 119734,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 120094,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 120094,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 120346,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 120744,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 121162,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 121545,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 121545,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 121986,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 122288,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 122683,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 122863,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 123043,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 123402,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 123786,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 123995,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 124505,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 124505,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 124912,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 125062,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 125632,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 125841,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 125991,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 126375,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 126735,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 127184,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 127431,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 127431,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 127861,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 128221,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 128557,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 128906,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 129289,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 129474,
+        "lane": 1,
+        "type": "tap"
+      }
+    ],
+    "hard": [
+      {
+        "time_ms": 98,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 3437,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 3437,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 3808,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 3808,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 4000,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 4191,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 4323,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 4454,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 4563,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 4969,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 4969,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 5283,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 5422,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 5576,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 6444,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 6444,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 6554,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 6641,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 6815,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 7140,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 7140,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 7326,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 7608,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 7732,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 7930,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 7930,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 8208,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 8411,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 8928,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 8928,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 9153,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 9265,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 9352,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 9613,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 9613,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 9799,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 9950,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 10066,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 10159,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 10321,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 10403,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 10697,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 10879,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 10879,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 11041,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 11238,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 11343,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 11552,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 11552,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 11831,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 11979,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 12129,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 12339,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 12585,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 12585,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 12934,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 13015,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 13131,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 13131,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 13305,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 13468,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 13630,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 13630,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 13990,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 14086,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 14338,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 14475,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 14475,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 14576,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 14780,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 14954,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 15105,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 15511,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 15635,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 15635,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 15758,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 15882,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 15882,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 16002,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 16219,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 16567,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 16660,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 16862,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 16997,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 16997,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 17105,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 17299,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 17609,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 17752,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 17752,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 17885,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 18155,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 18379,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 18471,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 18471,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 18622,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 18889,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 18889,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 19035,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 19242,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 19392,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 19528,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 19528,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 19691,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 19958,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 20139,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 20139,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 20329,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 20451,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 20619,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 20619,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 20712,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 21014,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 21177,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 21277,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 21409,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 21505,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 21641,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 21641,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 21792,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 22053,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 22365,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 22365,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 22567,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 22567,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 22717,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 22814,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 22930,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 23150,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 23388,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 23388,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 23568,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 23661,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 23777,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 23940,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 23940,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 24195,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 24413,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 24593,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 24683,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 24874,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 24970,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 25066,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 25066,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 25246,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 25426,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 25673,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 25774,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 25887,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 26037,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 26157,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 26157,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 26285,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 26517,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 26726,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 26819,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 26912,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 27063,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 27283,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 27475,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 27643,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 27754,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 27876,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 27876,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 28050,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 28135,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 28317,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 28507,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 28671,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 28770,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 28890,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 29009,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 29153,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 29241,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 29354,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 29562,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 29721,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 29849,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 29939,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 30089,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 30209,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 30305,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 30400,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 30569,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 30832,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 30952,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 31088,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 31335,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 31335,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 31487,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 31487,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 31646,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 31858,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 31974,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 32090,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 32351,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 32438,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 32570,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 32570,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 32763,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 32929,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 33024,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 33216,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 33541,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 33634,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 33634,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 33756,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 33852,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 34017,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 34099,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 34319,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 34559,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 34679,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 34818,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 34940,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 35027,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 35151,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 35275,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 35376,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 35712,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 35837,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 35837,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 36049,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 36153,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 36153,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 36386,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 36479,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 36718,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 36862,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 37001,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 37117,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 37210,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 37210,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 37465,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 37570,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 37814,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 37907,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 38023,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 38290,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 38290,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 38394,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 38499,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 38708,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 38882,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 38969,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 39079,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 39393,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 39393,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 39512,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 39648,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 39741,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 39919,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 40039,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 40159,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 40472,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 40565,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 40890,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 40890,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 41053,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 41195,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 41297,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 41471,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 41610,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 41777,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 41908,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 41908,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 42063,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 42226,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 42388,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 42602,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 42725,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 42910,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 43085,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 43166,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 43259,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 43375,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 43468,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 43731,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 43851,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 43941,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 44188,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 44269,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 44402,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 44524,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 44684,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 44774,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 44931,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 45082,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 45267,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 45383,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 45546,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 45546,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 45685,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 45906,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 46057,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 46150,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 46304,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 46428,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 46556,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 46683,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 46811,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 46962,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 47137,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 47284,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 47407,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 47531,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 47891,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 48019,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 48123,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 48216,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 48367,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 48483,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 48483,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 48646,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 48994,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 49113,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 49208,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 49400,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 49400,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 49807,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 49807,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 49923,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 50155,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 50155,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 50283,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 50515,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 50515,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 50852,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 51223,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 51223,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 51342,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 51438,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 51630,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 51630,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 51792,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 51931,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 52291,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 52393,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 52562,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 52562,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 52698,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 52698,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 52895,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 53092,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 53441,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 53638,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 53731,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 53824,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 53905,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 54012,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 54012,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 54192,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 54489,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 54648,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 54753,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 54857,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 54990,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 55252,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 55438,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 55589,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 55682,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 55836,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 55960,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 55960,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 56084,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 56297,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 56452,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 56692,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 56794,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 56924,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 57075,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 57197,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 57197,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 57361,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 57493,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 57829,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 58027,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 58143,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 58274,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 58465,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 58561,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 58723,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 58723,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 58932,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 59153,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 59269,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 59350,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 59536,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 59687,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 59822,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 60070,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 60273,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 60273,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 60453,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 60622,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 60767,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 60877,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 61051,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 61138,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 61370,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 61452,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 61556,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 61641,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 61858,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 62024,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 62204,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 62311,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 62431,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 62613,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 62761,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 62851,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 62941,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 63077,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 63205,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 63379,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 63463,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 63716,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 63913,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 64154,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 64154,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 64401,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 64493,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 64586,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 64671,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 64749,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 64931,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 65202,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 65292,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 65442,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 65562,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 65742,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 65831,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 65980,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 66154,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 66339,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 66339,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 66502,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 66630,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 66769,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 66850,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 66990,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 67222,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 67384,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 67512,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 67639,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 67767,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 67851,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 68127,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 68243,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 68365,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 68487,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 68615,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 68731,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 68847,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 68966,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 69158,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 69254,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 69457,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 69613,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 69695,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 69852,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 69947,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 70089,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 70283,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 70403,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 70577,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 70728,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 70879,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 71134,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 71134,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 71227,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 71320,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 71436,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 71630,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 71784,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 72057,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 72237,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 72237,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 72469,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 72597,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 72710,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 72800,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 72800,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 73058,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 73271,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 73271,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 73608,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 73712,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 73712,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 73805,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 73959,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 74083,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 74292,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 74455,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 74672,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 74815,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 74983,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 74983,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 75186,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 75186,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 75378,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 75546,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 75749,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 75839,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 76019,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 76199,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 76199,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 76382,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 76475,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 76568,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 76846,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 76846,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 77032,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 77206,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 77293,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 77439,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 77531,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 77628,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 77926,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 77926,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 78100,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 78263,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 78405,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 78507,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 78631,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 78754,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 79058,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 79238,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 79238,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 79418,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 79598,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 79598,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 79760,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 79958,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 80140,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 80248,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 80248,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 80446,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 80631,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 80728,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 80859,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 80991,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 81261,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 81261,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 81438,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 81583,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 81676,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 81798,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 81932,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 82071,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 82292,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 82489,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 82489,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 82621,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 82709,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 85891,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 85891,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 86262,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 86262,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 86448,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 86610,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 86765,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 87028,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 87400,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 87737,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 87911,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 88038,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 88898,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 88898,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 89037,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 89246,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 89432,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 89594,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 89594,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 89780,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 89942,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 90062,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 90186,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 90384,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 90662,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 90860,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 91382,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 91382,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 91607,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 91719,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 91870,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 91870,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 92067,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 92067,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 92404,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 92526,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 92613,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 92764,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 92949,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 93170,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 93170,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 93321,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 93495,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 93576,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 93777,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 93901,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 93991,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 94238,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 94319,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 94447,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 94586,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 94691,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 94819,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 95039,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 95039,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 95411,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 95411,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 95585,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 95759,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 95759,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 95922,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 96061,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 96204,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 96444,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 96607,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 96792,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 96912,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 96912,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 97268,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 97268,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 97419,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 97570,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 97965,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 98089,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 98089,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 98213,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 98337,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 98337,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 98487,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 98673,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 99021,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 99114,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 99308,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 99439,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 99551,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 99551,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 99753,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 100063,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 100206,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 100206,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 100357,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 100601,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 100833,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 100926,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 101018,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 101140,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 101343,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 101343,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 101489,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 101634,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 101846,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 101982,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 102067,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 102156,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 102426,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 102426,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 102522,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 102667,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 102905,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 103039,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 103166,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 103344,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 103468,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 103468,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 103564,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 103723,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 103983,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 104114,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 104246,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 104385,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 104507,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 104594,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 104594,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 104819,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 105036,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 105175,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 105268,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 105465,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 105674,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 105809,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 106034,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 106034,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 106158,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 106255,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 106405,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 106533,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 106693,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 106847,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 107050,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 107137,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 107334,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 107462,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 107648,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 107857,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 107857,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 107973,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 108089,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 108228,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 108371,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 108491,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 108707,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 108948,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 109053,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 109180,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 109296,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 109459,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 109679,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 109679,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 109807,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 109970,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 110097,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 110208,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 110330,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 110504,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 110709,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 110806,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 110928,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 111026,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 111224,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 111344,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 111463,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 111583,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 111781,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 111909,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 112001,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 112094,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 112303,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 112454,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 112543,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 112640,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 112814,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 112918,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 113046,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 113136,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 113316,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 113542,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 113755,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 113909,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 114100,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 114196,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 114196,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 114312,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 114457,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 114544,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 114814,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 114939,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 115217,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 115380,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 115380,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 115473,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 115659,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 115659,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 115929,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 116088,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 116227,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 116390,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 116483,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 116611,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 116762,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 116762,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 117001,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 117121,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 117272,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 117481,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 117795,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 117876,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 117876,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 118027,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 118027,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 118213,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 118314,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 118619,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 118898,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 118991,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 119153,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 119238,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 119339,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 119486,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 119486,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 119734,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 120094,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 120094,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 120206,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 120346,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 120346,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 120542,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 120542,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 120744,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 121162,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 121162,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 121466,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 121545,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 121545,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 121748,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 121986,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 122108,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 122288,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 122486,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 122486,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 122683,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 122863,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 122863,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 123043,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 123402,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 123402,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 123565,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 123786,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 123995,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 124087,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 124192,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 124415,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 124505,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 124505,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 124598,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 124912,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 125039,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 125295,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 125536,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 125632,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 125752,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 125841,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 125968,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 126375,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 126375,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 126495,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 126735,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 126735,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 126855,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 127004,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 127184,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 127431,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 127431,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 127544,
+        "lane": 0,
+        "type": "hold",
+        "duration_ms": 237
+      },
+      {
+        "time_ms": 127861,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 128006,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 128006,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 128174,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 128267,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 128557,
+        "lane": 2,
+        "type": "tap"
+      },
+      {
+        "time_ms": 128754,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 128906,
+        "lane": 1,
+        "type": "tap"
+      },
+      {
+        "time_ms": 129231,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 129413,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "time_ms": 129637,
+        "lane": 1,
+        "type": "tap"
+      }
+    ]
+  }
+}

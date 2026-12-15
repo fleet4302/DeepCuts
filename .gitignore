@@ -1,0 +1,18 @@
+# Downloaded local engine binaries
+tools/
+
+# Python virtual environment & caches
+beatmap_generator/.venv/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Godot 4 generated cache & build artifacts
+godot_game/.godot/
+godot_game/build/*.apk
+godot_game/build/*.aab
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.tmp

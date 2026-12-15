@@ -1,0 +1,185 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/gameplay_scene.gd" id="1_script"]
+[ext_resource type="Script" path="res://scripts/note_highway.gd" id="2_highway"]
+
+[node name="Gameplay" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Bg" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0431373, 0.0509804, 0.0627451, 1)
+
+[node name="AudioPlayer" type="AudioStreamPlayer" parent="."]
+unique_name_in_owner = true
+
+[node name="SafeMargin" type="MarginContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_top = 24
+theme_override_constants/margin_right = 20
+theme_override_constants/margin_bottom = 24
+
+[node name="MainCol" type="VBoxContainer" parent="SafeMargin"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="TopBar" type="HBoxContainer" parent="SafeMargin/MainCol"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="BackBtn" type="Button" parent="SafeMargin/MainCol/TopBar"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(140, 74)
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "Back"
+
+[node name="TitleLbl" type="Label" parent="SafeMargin/MainCol/TopBar"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 26
+text = "Track Title [NORMAL]"
+horizontal_alignment = 1
+vertical_alignment = 1
+clip_text = true
+
+[node name="DebugBtn" type="Button" parent="SafeMargin/MainCol/TopBar"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(170, 74)
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "Debug: ON"
+
+[node name="ProgressBar" type="ProgressBar" parent="SafeMargin/MainCol"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 12)
+layout_mode = 2
+show_percentage = false
+
+[node name="DebugPanel" type="PanelContainer" parent="SafeMargin/MainCol"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="DebugLbl" type="Label" parent="SafeMargin/MainCol/DebugPanel"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.75, 0.85, 0.92, 1)
+theme_override_font_sizes/font_size = 22
+text = "Audio: 0.0 ms | Lat: 0.0 ms\nOffset: +0.0 ms | Last Err: --"
+
+[node name="Stage" type="Control" parent="SafeMargin/MainCol"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Highway" type="Control" parent="SafeMargin/MainCol/Stage"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("2_highway")
+
+[node name="HudOverlay" type="VBoxContainer" parent="SafeMargin/MainCol/Stage"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 18.0
+offset_bottom = 220.0
+grow_horizontal = 2
+mouse_filter = 2
+
+[node name="ComboLbl" type="Label" parent="SafeMargin/MainCol/Stage/HudOverlay"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.92, 0.95, 0.98, 1)
+theme_override_font_sizes/font_size = 44
+text = "COMBO 0"
+horizontal_alignment = 1
+
+[node name="JudgmentLbl" type="Label" parent="SafeMargin/MainCol/Stage/HudOverlay"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/font_size = 54
+text = "PERFECT"
+horizontal_alignment = 1
+
+[node name="SummaryOverlay" type="ColorRect" parent="."]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.03, 0.035, 0.045, 0.9)
+
+[node name="Center" type="CenterContainer" parent="SummaryOverlay"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Card" type="VBoxContainer" parent="SummaryOverlay/Center"]
+custom_minimum_size = Vector2(760, 0)
+layout_mode = 2
+theme_override_constants/separation = 28
+
+[node name="DoneTitle" type="Label" parent="SummaryOverlay/Center/Card"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.486275, 1, 0.419608, 1)
+theme_override_font_sizes/font_size = 52
+text = "TRACK COMPLETE"
+horizontal_alignment = 1
+
+[node name="SummaryStats" type="Label" parent="SummaryOverlay/Center/Card"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_font_sizes/font_size = 34
+text = "PERFECT: 0"
+horizontal_alignment = 1
+
+[node name="Btns" type="HBoxContainer" parent="SummaryOverlay/Center/Card"]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="ReplayBtn" type="Button" parent="SummaryOverlay/Center/Card/Btns"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 30
+text = "Replay"
+
+[node name="DoneBtn" type="Button" parent="SummaryOverlay/Center/Card/Btns"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 30
+text = "Song Select"
