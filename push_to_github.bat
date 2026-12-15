@@ -103,6 +103,24 @@ if errorlevel 1 (
     )
 )
 
+set "APK_PATH=godot_game\build\DeepCuts_Prototype_debug.apk"
+set "RELEASE_TAG=v0.1.0-prototype"
+if exist "%APK_PATH%" (
+    echo.
+    echo Uploading APK to GitHub Release "%RELEASE_TAG%"...
+    gh release view "%RELEASE_TAG%" >nul 2>nul
+    if errorlevel 1 (
+        gh release create "%RELEASE_TAG%" "%APK_PATH%" --title "Deep Cuts Prototype (%RELEASE_TAG%)" --notes "Debug Android APK with bundled sample_track."
+    ) else (
+        gh release upload "%RELEASE_TAG%" "%APK_PATH%" --clobber
+    )
+    if errorlevel 1 (
+        echo [WARNING] APK release upload failed, though the code repo was pushed.
+    )
+) else (
+    echo [WARNING] APK not found at %APK_PATH%; skipping release upload.
+)
+
 echo.
 echo Done! Opening repository info:
 gh repo view --web 2>nul
